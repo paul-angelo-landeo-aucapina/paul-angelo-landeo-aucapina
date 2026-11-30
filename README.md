@@ -1,8 +1,16 @@
 <div align="center">
-  <img src="./assets/hero-academic.svg" alt="Paul Landeo Academic Cassette Futurism Banner" width="100%" />
-  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-academic-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-academic-light.svg" />
+    <img src="./assets/hero-academic-light.svg" alt="Paul Landeo Editorial Pixel-Brutalist Oscilloscope Banner" width="100%" />
+  </picture>
+  <br /><br />
   <a href="https://github.com/paulinopaul">
-    <img src="./assets/deck-link.svg" alt="Primary Account Link: github.com/paulinopaul" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/deck-link-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/deck-link-light.svg" />
+      <img src="./assets/deck-link-light.svg" alt="Primary Account Link: github.com/paulinopaul" width="100%" />
+    </picture>
   </a>
 </div>
 
@@ -15,7 +23,11 @@
 <br />
 
 <div align="center">
-  <img src="./assets/divider-rack.svg" alt="Cassette Futurism Rack Divider" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-editorial-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-editorial-light.svg" />
+    <img src="./assets/divider-editorial-light.svg" alt="Editorial Section Divider" width="100%" />
+  </picture>
 </div>
 
 ## `01 // ACADEMIC_PROFILE.DAT`
@@ -33,26 +45,58 @@
 <br />
 
 <div align="center">
-  <img src="./assets/divider-rack.svg" alt="Cassette Futurism Rack Divider" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-editorial-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-editorial-light.svg" />
+    <img src="./assets/divider-editorial-light.svg" alt="Editorial Section Divider" width="100%" />
+  </picture>
 </div>
 
 ## `02 // TECHNICAL_MODULES.SYS`
 
 <div align="center">
-  <img src="./assets/modules/mod-gns3.svg" alt="GNS3 Network Simulation Technical Module" width="415" />
-  <img src="./assets/modules/mod-c.svg" alt="C Systems and Firmware Technical Module" width="415" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/modules/mod-gns3-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/modules/mod-gns3-light.svg" />
+    <img src="./assets/modules/mod-gns3-light.svg" alt="GNS3 Network Simulation Technical Module" width="415" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/modules/mod-c-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/modules/mod-c-light.svg" />
+    <img src="./assets/modules/mod-c-light.svg" alt="C Systems and Firmware Technical Module" width="415" />
+  </picture>
   <br />
-  <img src="./assets/modules/mod-rust.svg" alt="Rust Memory-Safe Systems Technical Module" width="415" />
-  <img src="./assets/modules/mod-go.svg" alt="Go Concurrent Services Technical Module" width="415" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/modules/mod-rust-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/modules/mod-rust-light.svg" />
+    <img src="./assets/modules/mod-rust-light.svg" alt="Rust Memory-Safe Systems Technical Module" width="415" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/modules/mod-go-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/modules/mod-go-light.svg" />
+    <img src="./assets/modules/mod-go-light.svg" alt="Go Concurrent Services Technical Module" width="415" />
+  </picture>
   <br />
-  <img src="./assets/modules/mod-git.svg" alt="Git Version Control DAG Technical Module" width="415" />
-  <img src="./assets/modules/mod-esp32.svg" alt="ESP32 Embedded and RF Technical Module" width="415" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/modules/mod-git-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/modules/mod-git-light.svg" />
+    <img src="./assets/modules/mod-git-light.svg" alt="Git Version Control DAG Technical Module" width="415" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/modules/mod-esp32-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/modules/mod-esp32-light.svg" />
+    <img src="./assets/modules/mod-esp32-light.svg" alt="ESP32 Embedded and RF Technical Module" width="415" />
+  </picture>
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/divider-rack.svg" alt="Cassette Futurism Rack Divider" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-editorial-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-editorial-light.svg" />
+    <img src="./assets/divider-editorial-light.svg" alt="Editorial Section Divider" width="100%" />
+  </picture>
 </div>
 
 ## `03 // INSTITUTIONAL_EDUCATION.LOG`
@@ -64,7 +108,11 @@
 <br />
 
 <div align="center">
-  <img src="./assets/divider-rack.svg" alt="Cassette Futurism Rack Divider" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-editorial-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-editorial-light.svg" />
+    <img src="./assets/divider-editorial-light.svg" alt="Editorial Section Divider" width="100%" />
+  </picture>
 </div>
 
 ## `04 // ACADEMIC_REPOSITORIES.IDX`
@@ -81,7 +129,11 @@
 <br />
 
 <div align="center">
-  <img src="./assets/divider-rack.svg" alt="Cassette Futurism Rack Divider" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-editorial-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-editorial-light.svg" />
+    <img src="./assets/divider-editorial-light.svg" alt="Editorial Section Divider" width="100%" />
+  </picture>
 </div>
 
 ## `05 // LINKED_ACCOUNTS.NET`
